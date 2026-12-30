@@ -5,10 +5,8 @@ The goal is to compute the full one-loop quantum-corrected partition function of
 
 ## Contents
 - `one-loop-sds-proposal.pdf` – I show that a proposal that the second-order variation of the constraint functional can be discarded is incorrect.
-- `one-loop-sds-gauge-dependency.pdf` – I sketch that the area constraint functional likely leads to a gauge dependency in the one-loop partition function.
 - `no-gauge-dependency-from-covariant-constraints.pdf` – I show that including a covariant constraint functional in the Nariai and de Sitter partition function does not lead to a gauge dependency. This suggests that covariant constraint functionals do not lead to gauge dependencies.
 - `sds-zero-mode-volume.pdf` – Under the assumption that only the Killing vectors contribute to the zero mode volume, I calculate the zero mode volume of Schwarzschild-de Sitter. I find it does not interpolate between the de Sitter and Nariai zero mode volume.
-- `sds-scalar-spectrum.pdf` - I obtain a semiclassical analytic expression for the Schwarzschild-de Sitter scalar modes.
 
 
 Feel free to read, share, or use, but please cite or credit appropriately.
